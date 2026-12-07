@@ -3,11 +3,11 @@
 ## Dashboard Preview
 ### 1. Sales & Revenue Analysis
 
-![Sales & Revenue Dashboard](preview 1.png)
+![Sales & Revenue Dashboard](preview%201.png)
 
 ### 2. Customer & Shipping Analysis
 
-![Customer & Shipping Dashboard](preview 2.png)
+![Customer & Shipping Dashboard](preview%202.png)
 
 ## Project Overview
 An interactive Power BI dashboard designed to analyze sales performance, revenue trends, customer behavior, and shipping efficiency using an external OData sales data source.
